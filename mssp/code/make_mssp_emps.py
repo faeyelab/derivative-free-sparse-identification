@@ -214,9 +214,15 @@ for m, lab in NOISE_METHODS:
         if not ch:
             cells.append("--")
             continue
-        c = max(set(ch), key=ch.count)
-        c = c.strip("[]").split(",")[0] + "\\,ms" if c.startswith("[") else (
-            c.replace(".0", "") + ("\\,Hz" if "IDIM" in m else ""))
+        # most frequent choice; ties are shown as "a/b" (sorted), so the table does not depend
+        # on the hash order of a set
+        top = max(ch.count(v) for v in ch)
+        win = sorted({v for v in ch if ch.count(v) == top},
+                     key=lambda v: float(v.strip("[]").split(",")[0]))
+        if win[0].startswith("["):
+            c = "/".join(v.strip("[]").split(",")[0] for v in win) + "\\,ms"
+        else:
+            c = "/".join(v.replace(".0", "") for v in win) + ("\\,Hz" if "IDIM" in m else "")
         cells.append(c)
     T.append(lab + " & " + " & ".join(cells) + " \\\\")
 T += ["\\bottomrule", "\\end{tabular}"]

@@ -100,6 +100,11 @@ for tag, (old, new, src) in zip(("CWS", "MSTLS", "IdimAsymTuned", "IdimAsymMatch
 cws_new = collections.Counter(str(r["methods"]["CWS, wide grid"]["tuned"]) for sg in SIG for r in byX[sg])
 wide = sum(v for k, v in cws_new.items() if k in ("[80, 160, 320]", "[100, 200, 400]"))
 macro("GridCWSWidePct", 100 * wide / sum(cws_new.values()), "%.0f")
+# at 1 mm: how often the tuned choices sit at the edge of the wide grids
+_x1 = byX[1e-3]
+macro("GridIdimEdgeN", sum(r["methods"]["IDIM-LS, asymmetric, tuned, wide grid"]["tuned"] == 1.0 for r in _x1), "%d")
+macro("GridCWSEdgeN", sum(list(r["methods"]["CWS, wide grid"]["tuned"]) == [100, 200, 400] for r in _x1), "%d")
+macro("GridEdgeDraws", len(_x1), "%d")
 
 # supplementary table: estimators and grids against noise
 ROWS = [("CWS, wide grid", "\\CWS, wider grid"), ("MSTLS (WSINDy), wide grid", "MSTLS, wider grid"),
