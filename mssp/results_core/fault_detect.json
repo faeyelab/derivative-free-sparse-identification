@@ -1,0 +1,916 @@
+{
+ "sim": {
+  "threshold": {
+   "weak, CWS": 3.5954285486668,
+   "strong, CWS": 3.213116706418712,
+   "strong, SINDy": 16.03761726961282
+  },
+  "seeds": 20,
+  "tau": 0.6,
+  "win": 2.4,
+  "onset": 30.0,
+  "methods": [
+   "weak, CWS",
+   "strong, CWS",
+   "strong, SINDy"
+  ],
+  "cws_terms": [
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ],
+   [
+    "D2[sin th]",
+    "D1[x]",
+    "F"
+   ]
+  ],
+  "sindy_terms": [
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "cos th",
+    "sin th cos th",
+    "th^2",
+    "x sin th",
+    "F"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[sin th]",
+    "D1[cos th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "F",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "D1[cos th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "th",
+    "cos th",
+    "x^2",
+    "x sin th",
+    "F"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[x^2/2]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "D1[cos th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "D1[cos th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "cos th",
+    "th^2",
+    "F"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "th^2",
+    "F",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D2[x cos th]",
+    "D1[x]",
+    "D1[th]",
+    "D1[sin th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x sin th]",
+    "D1[x]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th"
+   ],
+   [
+    "D2[th]",
+    "D2[sin th]",
+    "D2[cos th]",
+    "D2[th^2/2]",
+    "D2[x^2/2]",
+    "D2[x th]",
+    "D2[x sin th]",
+    "D1[x]",
+    "D1[sin th]",
+    "D1[cos th]",
+    "1",
+    "x",
+    "th",
+    "sin th",
+    "cos th",
+    "sin th cos th",
+    "x^2",
+    "th^2",
+    "x sin th",
+    "F",
+    "F sin th",
+    "F cos th"
+   ]
+  ],
+  "far_healthy": {
+   "weak, CWS": 0.05,
+   "strong, CWS": 0.45,
+   "strong, SINDy": 0.2
+  },
+  "far_prefault": {},
+  "detect": {
+   "actuator|0.02": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 2.6400000000000006,
+     "q25": 1.9200000000000017,
+     "q75": 4.4399999999999995,
+     "prefault_alarm": 0.0
+    },
+    "strong, CWS": {
+     "rate": 0.15,
+     "median_delay": 1.1850000000000023,
+     "q25": 1.1050000000000022,
+     "q75": 1.3800000000000008,
+     "prefault_alarm": 0.4
+    },
+    "strong, SINDy": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.15
+    }
+   },
+   "actuator|0.05": {
+    "weak, CWS": {
+     "rate": 0.95,
+     "median_delay": 1.4400000000000013,
+     "q25": 0.8400000000000016,
+     "q75": 1.9200000000000017,
+     "prefault_alarm": 0.05
+    },
+    "strong, CWS": {
+     "rate": 0.5,
+     "median_delay": 2.330000000000002,
+     "q25": 1.732499999999999,
+     "q75": 4.347500000000004,
+     "prefault_alarm": 0.35
+    },
+    "strong, SINDy": {
+     "rate": 0.05,
+     "median_delay": 7.774999999999999,
+     "q25": 7.774999999999999,
+     "q75": 7.774999999999999,
+     "prefault_alarm": 0.2
+    }
+   },
+   "actuator|0.1": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.7200000000000024,
+     "q25": 0.6600000000000019,
+     "q75": 0.7200000000000024,
+     "prefault_alarm": 0.0
+    },
+    "strong, CWS": {
+     "rate": 0.6,
+     "median_delay": 1.2300000000000004,
+     "q25": 0.9749999999999988,
+     "q75": 2.1800000000000033,
+     "prefault_alarm": 0.4
+    },
+    "strong, SINDy": {
+     "rate": 0.2,
+     "median_delay": 2.410000000000002,
+     "q25": 1.6825000000000019,
+     "q75": 4.687500000000002,
+     "prefault_alarm": 0.25
+    }
+   },
+   "actuator|0.2": {
+    "weak, CWS": {
+     "rate": 0.9,
+     "median_delay": 0.7200000000000024,
+     "q25": 0.7200000000000024,
+     "q75": 0.9600000000000009,
+     "prefault_alarm": 0.1
+    },
+    "strong, CWS": {
+     "rate": 0.75,
+     "median_delay": 0.9649999999999999,
+     "q25": 0.7150000000000016,
+     "q75": 1.3200000000000003,
+     "prefault_alarm": 0.25
+    },
+    "strong, SINDy": {
+     "rate": 0.5,
+     "median_delay": 5.720000000000006,
+     "q25": 2.405000000000003,
+     "q75": 9.75,
+     "prefault_alarm": 0.25
+    }
+   },
+   "friction|0.5": {
+    "weak, CWS": {
+     "rate": 0.95,
+     "median_delay": 1.4400000000000013,
+     "q25": 0.9600000000000009,
+     "q75": 1.8000000000000025,
+     "prefault_alarm": 0.05
+    },
+    "strong, CWS": {
+     "rate": 0.55,
+     "median_delay": 5.244999999999997,
+     "q25": 2.7650000000000006,
+     "q75": 8.675,
+     "prefault_alarm": 0.35
+    },
+    "strong, SINDy": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.15
+    }
+   },
+   "friction|1.0": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.7200000000000024,
+     "q25": 0.7200000000000024,
+     "q75": 0.9600000000000009,
+     "prefault_alarm": 0.0
+    },
+    "strong, CWS": {
+     "rate": 0.65,
+     "median_delay": 1.754999999999999,
+     "q25": 0.7149999999999999,
+     "q75": 2.3049999999999997,
+     "prefault_alarm": 0.35
+    },
+    "strong, SINDy": {
+     "rate": 0.3,
+     "median_delay": 6.134999999999998,
+     "q25": 2.1324999999999994,
+     "q75": 9.320000000000002,
+     "prefault_alarm": 0.3
+    }
+   },
+   "friction|2.0": {
+    "weak, CWS": {
+     "rate": 0.95,
+     "median_delay": 0.4800000000000004,
+     "q25": 0.4800000000000004,
+     "q75": 0.7200000000000024,
+     "prefault_alarm": 0.05
+    },
+    "strong, CWS": {
+     "rate": 0.65,
+     "median_delay": 0.8249999999999993,
+     "q25": 0.625,
+     "q75": 1.0249999999999986,
+     "prefault_alarm": 0.35
+    },
+    "strong, SINDy": {
+     "rate": 0.5,
+     "median_delay": 2.440000000000005,
+     "q25": 1.3549999999999986,
+     "q75": 3.6925000000000043,
+     "prefault_alarm": 0.15
+    }
+   },
+   "joint|0.01": {
+    "weak, CWS": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.05
+    },
+    "strong, CWS": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.35
+    },
+    "strong, SINDy": {
+     "rate": 0.05,
+     "median_delay": 17.325000000000003,
+     "q25": 17.325000000000003,
+     "q75": 17.325000000000003,
+     "prefault_alarm": 0.05
+    }
+   },
+   "joint|0.03": {
+    "weak, CWS": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.0
+    },
+    "strong, CWS": {
+     "rate": 0.0,
+     "median_delay": null,
+     "q25": null,
+     "q75": null,
+     "prefault_alarm": 0.5
+    },
+    "strong, SINDy": {
+     "rate": 0.05,
+     "median_delay": 11.975000000000001,
+     "q25": 11.975000000000001,
+     "q75": 11.975000000000001,
+     "prefault_alarm": 0.2
+    }
+   }
+  }
+ },
+ "silverbox": {
+  "methods": [
+   "weak, CWS",
+   "weak, linear",
+   "strong, SINDy"
+  ],
+  "half_width": 20,
+  "win": 0.5,
+  "threshold": {
+   "weak, CWS": 9.948079475622096,
+   "weak, linear": 4.069432326921792,
+   "strong, SINDy": 2.371329465609479
+  },
+  "scale": {
+   "weak, CWS": 2.0983301224422557,
+   "weak, linear": 6.497407845331947,
+   "strong, SINDy": 185.26574452572171
+  },
+  "far": {
+   "weak, CWS": {
+    "any": false,
+    "frac": 0.0
+   },
+   "weak, linear": {
+    "any": true,
+    "frac": 0.033855482566953005
+   },
+   "strong, SINDy": {
+    "any": true,
+    "frac": 0.02543710155904816
+   }
+  },
+  "detect": {
+   "gain|0.005": {
+    "weak, CWS": {
+     "rate": 0.0,
+     "median_delay": null
+    },
+    "weak, linear": {
+     "rate": 0.125,
+     "median_delay": 2.782010321946423
+    },
+    "strong, SINDy": {
+     "rate": 0.125,
+     "median_delay": 3.0359629720652066
+    }
+   },
+   "gain|0.01": {
+    "weak, CWS": {
+     "rate": 0.0,
+     "median_delay": null
+    },
+    "weak, linear": {
+     "rate": 0.125,
+     "median_delay": 2.782010321946423
+    },
+    "strong, SINDy": {
+     "rate": 0.125,
+     "median_delay": 3.0359629720652066
+    }
+   },
+   "gain|0.02": {
+    "weak, CWS": {
+     "rate": 0.125,
+     "median_delay": 1.7596461046940277
+    },
+    "weak, linear": {
+     "rate": 0.125,
+     "median_delay": 2.782010321946423
+    },
+    "strong, SINDy": {
+     "rate": 0.125,
+     "median_delay": 3.029409355287946
+    }
+   },
+   "gain|0.05": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.399039192968905
+    },
+    "weak, linear": {
+     "rate": 0.25,
+     "median_delay": 2.070796615525051
+    },
+    "strong, SINDy": {
+     "rate": 0.5,
+     "median_delay": 0.42978852883005914
+    }
+   },
+   "offset|0.001": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.06421959297358626
+    },
+    "weak, linear": {
+     "rate": 1.0,
+     "median_delay": 0.13689452187854556
+    },
+    "strong, SINDy": {
+     "rate": 0.5,
+     "median_delay": 2.5885323409285057
+    }
+   },
+   "offset|0.002": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.04485131481936655
+    },
+    "weak, linear": {
+     "rate": 1.0,
+     "median_delay": 0.061089070673736146
+    },
+    "strong, SINDy": {
+     "rate": 1.0,
+     "median_delay": 0.22589497829114613
+    }
+   },
+   "offset|0.005": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.03174408126484973
+    },
+    "weak, linear": {
+     "rate": 1.0,
+     "median_delay": 0.03829769804210592
+    },
+    "strong, SINDy": {
+     "rate": 1.0,
+     "median_delay": 0.026975154770678245
+    }
+   },
+   "offset|0.01": {
+    "weak, CWS": {
+     "rate": 1.0,
+     "median_delay": 0.025190464487589992
+    },
+    "weak, linear": {
+     "rate": 1.0,
+     "median_delay": 0.03174408126484973
+    },
+    "strong, SINDy": {
+     "rate": 1.0,
+     "median_delay": 0.0019602335896280465
+    }
+   }
+  }
+ }
+}

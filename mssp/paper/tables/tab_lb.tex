@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llccc|c@{}}
+\toprule
+\textbf{Equation} & \textbf{Competitor} & \multicolumn{3}{>{\columncolor{wfsAHead}}c|}{\textbf{Bound at} $\sigma=$} & \cellcolor{wfsBHead}\CWS{} exact \\
+ & & $10^{-3}$ & $10^{-2}$ & $5{\times}10^{-2}$ & \cellcolor{wfsBHead}at $5{\times}10^{-2}$ \\
+\midrule
+Simple pendulum (1) & $\sin x$ $\to$ $x$, $x^3$ & 0.24 & 0.91 & 0.98 & 100\% \\
+Hindmarsh--Rose (3) & $z$ $\to$ $z^2$, $z^3$ & 0.00 & 0.24 & 0.81 & 100\% \\
+Morris--Lecar (2) & $x$ $\to$ $x^3$, $\sin x$ & 0.00 & 0.00 & 0.06 & 100\% \\
+Cubic variable inertia (1) & $x$ $\to$ $x^3$, $\sin x$ & 0.05 & 0.84 & 0.97 & 0\% \\
+Variable mass (1) & $x$ $\to$ $x^3$, $\sin x$ & 0.00 & 0.15 & 0.77 & 100\% \\
+Inertia pendulum (1) & $\sin x$ $\to$ $x$, $x^3$ & 0.95 & 1.00 & 1.00 & 0\% \\
+\bottomrule
+\end{tabular}

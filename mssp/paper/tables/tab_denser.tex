@@ -1,0 +1,13 @@
+\begin{tabular}{@{}llccc|c@{}}
+\toprule
+\textbf{Equation} & \textbf{True (denser) model} & \multicolumn{3}{>{\columncolor{wfsAHead}}c|}{\CWS{} F1 at $\sigma=$} & \cellcolor{wfsBHead}Sparser model \\
+ & & $10^{-3}$ & $10^{-2}$ & $5{\times}10^{-2}$ & \cellcolor{wfsBHead}selected \\
+\midrule
+Simple pendulum (1) & $x$, $x^3$ & 0.00 & 0.00 & 0.00 & 100\% \\
+Hindmarsh--Rose (3) & $1$, $x$, $z^2$, $z^3$ & 0.57 & 0.57 & 0.57 & 100\% \\
+Morris--Lecar (2) & $y$, $x^3$, $\sin x$ & 1.00 & 0.40 & 0.40 & 67\% \\
+Cubic variable inertia (1) & $D_t^2(x^3/3)$, $x^3$, $\sin x$ & 0.40 & 0.40 & 0.80 & 67\% \\
+Variable mass (1) & $D_t^2(x^2/2)$, $\dot x$, $x^3$, $\sin x$ & 0.57 & 0.57 & 0.57 & 100\% \\
+Inertia pendulum (1) & $D_t^2(x^3/3)$, $x$, $x^3$ & 0.40 & 0.40 & 0.40 & 67\% \\
+\bottomrule
+\end{tabular}

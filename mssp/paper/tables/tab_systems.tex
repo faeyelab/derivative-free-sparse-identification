@@ -1,0 +1,26 @@
+\begin{tabular}{@{}llp{4.25in}cc@{}}
+\toprule
+\textbf{System} & \textbf{Group} & \textbf{Ground-truth equations} & \textbf{Obs.} & $\boldsymbol{T,\ \Delta t}$ \\
+\midrule
+Spring--mass damper & 2nd & $\ddot x=-4x-0.4\dot x$ & $x$ & $20$, $0.01$ \\
+Simple pendulum & 2nd & $\ddot x=-4\sin x$ & $x$ & $20$, $0.01$ \\
+Pendulum, drag & 2nd & $\ddot x=-4\sin x-0.3\dot x$ & $x$ & $20$, $0.01$ \\
+Linear damped osc. & Can. & $\dot x=-0.1x+2y,\ \dot y=-2x-0.1y$ & $x,y$ & $25$, $0.01$ \\
+Cubic damped osc. & Can. & $\dot x=-0.1x^3+2y^3,\ \dot y=-2x^3-0.1y^3$ & $x,y$ & $25$, $0.01$ \\
+Lorenz & Can. & $\dot x=-10x+10y,\ \dot y=28x-xz-y,\ \dot z=xy-2.667z$ & $x,y,z$ & $10$, $0.002$ \\
+Hopf & Can. & $\dot x=0.3x-xy^2-x^3-y,\ \dot y=x-x^2y+0.3y-y^3$ & $x,y$ & $25$, $0.01$ \\
+Van der Pol & 1st & $\dot x=y,\ \dot y=-x-2x^2y+2y$ & $x,y$ & $25$, $0.005$ \\
+FitzHugh--Nagumo & 1st & $\dot x=0.5+x-0.3333x^3-y,\ \dot y=0.056+0.08x-0.064y$ & $x,y$ & $100$, $0.02$ \\
+Lotka--Volterra & 1st & $\dot x=x-0.1xy,\ \dot y=0.075xy-1.5y$ & $x,y$ & $20$, $0.005$ \\
+Hindmarsh--Rose & 1st & $\dot x=2+3x^2-x^3+y-z,\ \dot y=1-5x^2-y,\ \dot z=0.0384+0.024x-6{\times}10^{-3}z$ & $x,y,z$ & $200$, $0.05$ \\
+Sel'kov & 1st & $\dot x=-x+x^2y+0.08y,\ \dot y=0.6-x^2y-0.08y$ & $x,y$ & $60$, $0.02$ \\
+Brusselator & 1st & $\dot x=1-4x+x^2y,\ \dot y=3x-x^2y$ & $x,y$ & $30$, $0.005$ \\
+Morris--Lecar & 1st & $\dot x=0.15+0.6x-0.5x^3-y,\ \dot y=0.06x-0.05y$ & $x,y$ & $120$, $0.02$ \\
+R\"ossler & 1st & $\dot x=-y-z,\ \dot y=x+0.2y,\ \dot z=0.2+xz-5.7z$ & $x,y,z$ & $25$, $0.005$ \\
+Oregonator & S/F & $\dot x=101x-101xy-101x^2+8.46{\times}10^{-4}y,\ \dot y=-5.05{\times}10^{4}xy-0.423y+5.05{\times}10^{4}z,\ \dot z=x-z$ & $x,y,z$ & $6$, $0.002$ \\
+Driven Duffing & S/F & $\ddot x=0.5\cos\omega t-x-0.3\dot x-x^3$, $\omega=1.2$ & $x$ & $40$, $0.01$ \\
+Variable inertia & Cons. & $\ddot x=-0.6\tfrac{d^2}{dt^2}\tfrac{x^3}{3}-4x$ & $x$ & $20$, $0.01$ \\
+Variable mass & Cons. & $\ddot x=-0.3\tfrac{d^2}{dt^2}\tfrac{x^2}{2}-3x-0.25\dot x$ & $x$ & $20$, $0.01$ \\
+Inertia pendulum & Cons. & $\ddot x=-0.4\tfrac{d^2}{dt^2}\tfrac{x^3}{3}-4\sin x$ & $x$ & $25$, $0.01$ \\
+\bottomrule
+\end{tabular}

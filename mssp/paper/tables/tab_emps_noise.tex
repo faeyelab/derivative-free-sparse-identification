@@ -1,0 +1,44 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$\sigma_q$ ($\mu$m) & 10 & 30 & 100 & 300 & 1000 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Closed-loop force error $e_F$ on the cross-test record (\%), mean (max) over 20 draws}} \\
+\rowcolor{wfsOurs}\CWS{} (ours) & 8.23 (8.23) & 8.23 (8.23) & 8.22 (8.24) & 8.22 (8.26) & 8.25 (8.40) \\
+MSTLS (WSINDy loss) & 8.22 (8.22) & 8.22 (8.23) & 8.22 (8.24) & 8.22 (8.26) & 8.26 (8.40) \\
+SINDy & 8.86 (8.95) & 8.95 (9.14) & 9.55 (10.08) & 15.41 (17.62) & 22.38 (31.00) \\
+SINDy, matched filter & 8.76 (8.84) & 8.81 (8.98) & 9.39 (12.08) & 12.26 (14.04) & 17.00 (19.51) \\
+IDIM-LS, sym., 100\,Hz & 9.31 (9.41) & 30.18 (31.25) & 354 (402) & 545 (547) & 547 (550) \\
+IDIM-LS, sym., tuned & 8.67 (8.68) & 8.67 (8.68) & 9.13 (9.18) & 8.67 (8.76) & 11.27 (12.24) \\
+IDIM-LS, sym., matched & 8.60 (8.60) & 8.60 (8.60) & 8.60 (8.61) & 8.62 (8.65) & 8.67 (8.74) \\
+IDIM-LS, asym., 100\,Hz & 8.92 (9.02) & 30.07 (31.15) & 353 (400) & 543 (546) & 544 (549) \\
+IDIM-LS, asym., tuned & 8.27 (8.27) & 8.26 (8.28) & 8.75 (8.80) & 8.27 (8.37) & 10.96 (11.94) \\
+IDIM-LS, asym., matched & 8.21 (8.21) & 8.21 (8.21) & 8.21 (8.22) & 8.23 (8.26) & 8.31 (8.39) \\
+IDIM-LS, asym., matched, TP sign & 8.21 (8.21) & 8.21 (8.22) & 8.21 (8.22) & 8.23 (8.27) & 8.42 (8.59) \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Mass estimate $M$ (kg), mean $\pm$ s.d.}} \\
+\rowcolor{wfsOurs}\CWS{} (ours) & 94.9 $\pm$ 0.1 & 94.8 $\pm$ 0.0 & 94.6 $\pm$ 0.1 & 94.6 $\pm$ 0.3 & 94.4 $\pm$ 0.7 \\
+MSTLS (WSINDy loss) & 94.6 $\pm$ 0.1 & 94.6 $\pm$ 0.1 & 94.6 $\pm$ 0.1 & 94.6 $\pm$ 0.3 & 94.4 $\pm$ 0.7 \\
+SINDy & 97.4 $\pm$ 0.1 & 97.5 $\pm$ 0.2 & 98.5 $\pm$ 0.6 & 106.3 $\pm$ 1.2 & 112.1 $\pm$ 3.8 \\
+SINDy, matched filter & 97.0 $\pm$ 0.1 & 97.1 $\pm$ 0.2 & 97.9 $\pm$ 1.2 & 102.5 $\pm$ 1.0 & 107.7 $\pm$ 2.0 \\
+IDIM-LS, sym., 100\,Hz & 90.7 $\pm$ 0.2 & 65.8 $\pm$ 0.8 & 16.1 $\pm$ 0.6 & 2.1 $\pm$ 0.1 & 0.2 $\pm$ 0.0 \\
+IDIM-LS, sym., tuned & 94.4 $\pm$ 0.0 & 93.7 $\pm$ 0.1 & 96.7 $\pm$ 0.1 & 93.9 $\pm$ 0.5 & 100.6 $\pm$ 0.8 \\
+IDIM-LS, sym., matched & 93.7 $\pm$ 0.0 & 93.7 $\pm$ 0.0 & 93.7 $\pm$ 0.1 & 93.4 $\pm$ 0.2 & 93.0 $\pm$ 0.2 \\
+IDIM-LS, asym., 100\,Hz & 90.7 $\pm$ 0.2 & 65.8 $\pm$ 0.8 & 16.2 $\pm$ 0.6 & 2.1 $\pm$ 0.1 & 0.2 $\pm$ 0.0 \\
+IDIM-LS, asym., tuned & 94.4 $\pm$ 0.0 & 93.7 $\pm$ 0.1 & 96.7 $\pm$ 0.1 & 94.0 $\pm$ 0.5 & 100.7 $\pm$ 0.8 \\
+IDIM-LS, asym., matched & 93.7 $\pm$ 0.0 & 93.8 $\pm$ 0.0 & 93.7 $\pm$ 0.1 & 93.5 $\pm$ 0.2 & 93.0 $\pm$ 0.2 \\
+IDIM-LS, asym., matched, TP sign & 93.7 $\pm$ 0.0 & 93.7 $\pm$ 0.0 & 93.7 $\pm$ 0.1 & 93.4 $\pm$ 0.2 & 92.4 $\pm$ 0.4 \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Tuned smoothing parameter (most frequent choice)}} \\
+\CWS{} (ours) & 60\,ms & 60\,ms & 60\,ms & 60\,ms & 60\,ms \\
+MSTLS (WSINDy loss) & 60\,ms & 60\,ms & 60\,ms & 60\,ms & 60\,ms \\
+SINDy & 21 & 21 & 21 & 51 & 51 \\
+SINDy, matched filter & 21 & 21 & 21 & 51 & 101 \\
+IDIM-LS, sym., 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz \\
+IDIM-LS, sym., tuned & 20\,Hz & 20\,Hz & 10\,Hz & 10\,Hz & 5\,Hz \\
+IDIM-LS, sym., matched & 5\,Hz & 5\,Hz & 5\,Hz & 5\,Hz & 2\,Hz \\
+IDIM-LS, asym., 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz & 100\,Hz \\
+IDIM-LS, asym., tuned & 20\,Hz & 20\,Hz & 10\,Hz & 10\,Hz & 5\,Hz \\
+IDIM-LS, asym., matched & 5\,Hz & 5\,Hz & 5\,Hz & 5\,Hz & 2\,Hz \\
+IDIM-LS, asym., matched, TP sign & 5\,Hz & 5\,Hz & 5\,Hz & 5\,Hz & 2\,Hz \\
+\bottomrule
+\end{tabular}

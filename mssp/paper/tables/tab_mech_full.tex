@@ -1,0 +1,25 @@
+\begin{tabular}{@{}llc|ccc|ccc@{}}
+\toprule
+\textbf{System} & \textbf{Target} & $P$ & \multicolumn{3}{c|}{Floor at $s=$} & \multicolumn{3}{c}{F1 pilot / \CWS{} at $\sigma=$} \\
+ & & & 2 & 4 & 8 & 0 & $10^{-3}$ & $10^{-2}$ \\
+\midrule
+Cart-pole, friction & $x$ & 24 & 0.09 & $1{\times}10^{-5}$ & $1{\times}10^{-5}$ & 1.00/1.00 & 1.00/1.00 & 1.00/1.00 \\
+ & $\theta$ & 23 & 0.04 & $8{\times}10^{-3}$ & $4{\times}10^{-3}$ & \multicolumn{3}{c}{no sparse relation} \\
+Cart-pole, no friction & $x$ & 24 & $4{\times}10^{-5}$ & $3{\times}10^{-5}$ & $3{\times}10^{-5}$ & 1.00/1.00 & 1.00/1.00 & 0.13/0.80 \\
+ & $\theta$ & 23 & 0.02 & $2{\times}10^{-3}$ & $8{\times}10^{-4}$ & \multicolumn{3}{c}{no sparse relation} \\
+ & $w(\theta)$ & 25 & $4{\times}10^{-8}$ & $3{\times}10^{-8}$ & $3{\times}10^{-8}$ & 1.00/1.00 & 0.96/1.00 & 0.79/1.00 \\
+Sph.\ pendulum on cart & $x$ & 23 & 0.11 & $1{\times}10^{-5}$ & $1{\times}10^{-5}$ & 1.00/1.00 & 1.00/1.00 & 0.97/1.00 \\
+ & $\theta$ & 22 & $4{\times}10^{-3}$ & $5{\times}10^{-4}$ & $5{\times}10^{-4}$ & \multicolumn{3}{c}{no sparse relation} \\
+ & $\varphi$ & 22 & 0.81 & 0.76 & 0.72 & \multicolumn{3}{c}{no sparse relation} \\
+Double pendulum & $\theta_1$ & 28 & 0.02 & $7{\times}10^{-3}$ & $3{\times}10^{-3}$ & \multicolumn{3}{c}{no sparse relation} \\
+ & $\theta_2$ & 28 & 0.03 & $9{\times}10^{-3}$ & $2{\times}10^{-3}$ & \multicolumn{3}{c}{no sparse relation} \\
+Particle, polar coord. & $r$ & 33 & 0.11 & 0.10 & 0.03 & \multicolumn{3}{c}{no sparse relation} \\
+ & $\varphi$ & 33 & 0.23 & 0.12 & 0.05 & \multicolumn{3}{c}{no sparse relation} \\
+ & $r\cos\varphi$ & 33 & 0.09 & $2{\times}10^{-7}$ & $2{\times}10^{-7}$ & 1.00/1.00 & 0.87/1.00 & 0.32/0.66 \\
+ & $r\sin\varphi$ & 33 & 0.06 & $3{\times}10^{-7}$ & $3{\times}10^{-7}$ & 1.00/1.00 & 0.67/1.00 & 0.26/0.50 \\
+Metric $\diag(1{+}y^2,1)$ & $x$ & 20 & 0.18 & 0.03 & 0.01 & \multicolumn{3}{c}{no sparse relation} \\
+ & $y$ & 19 & 0.04 & $2{\times}10^{-3}$ & $2{\times}10^{-3}$ & \multicolumn{3}{c}{no sparse relation} \\
+Coupled momentum form & $x$ & 17 & 0.09 & $2{\times}10^{-6}$ & $2{\times}10^{-6}$ & 1.00/1.00 & 1.00/1.00 & 1.00/1.00 \\
+ & $y$ & 17 & 0.16 & $2{\times}10^{-6}$ & $2{\times}10^{-6}$ & 1.00/1.00 & 1.00/1.00 & 1.00/1.00 \\
+\bottomrule
+\end{tabular}

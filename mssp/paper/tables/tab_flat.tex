@@ -1,0 +1,24 @@
+\begin{tabular}{@{}llcllc@{}}
+\toprule
+\textbf{System} & \cellcolor{wfsAHead}Metric & \cellcolor{wfsAHead}$r$ & \cellcolor{wfsBHead}Target & \cellcolor{wfsBHead}Floor & \cellcolor{wfsBHead}F1 \\
+\midrule
+Cart-pole, cart friction & flat & 1 & $x$ & $1{\times}10^{-5}$ & 1.00/1.00 \\
+ & &  & $\theta$ & $4{\times}10^{-3}$$^*$ & -- \\
+Cart-pole, no friction & flat & 2 & $x$ & $4{\times}10^{-5}$ & 1.00/0.80 \\
+ & &  & $\theta$ & $8{\times}10^{-4}$$^*$ & -- \\
+ & &  & $w(\theta)$ & $4{\times}10^{-8}$ & 1.00/1.00 \\
+Sph.\ pendulum on cart & curved & 1 & $x$ & $1{\times}10^{-5}$ & 1.00/1.00 \\
+ & &  & $\theta$ & $5{\times}10^{-4}$$^*$ & -- \\
+ & &  & $\varphi$ & 0.72$^*$ & -- \\
+Double pendulum & curved & 0 & $\theta_1$ & $3{\times}10^{-3}$$^*$ & -- \\
+ & &  & $\theta_2$ & $2{\times}10^{-3}$$^*$ & -- \\
+Particle, polar coord. & flat & 2 & $r$ & 0.03$^*$ & -- \\
+ & &  & $r\cos\varphi$ & $2{\times}10^{-7}$ & 1.00/0.66 \\
+ & &  & $r\sin\varphi$ & $3{\times}10^{-7}$ & 1.00/0.50 \\
+Metric $\diag(1{+}y^2,1)$ & curved & 0 & $x$ & 0.01$^*$ & -- \\
+ & &  & $y$ & $2{\times}10^{-3}$$^*$ & -- \\
+Coupled momentum form & flat & 2 & $x$ & $2{\times}10^{-6}$ & 1.00/1.00 \\
+ & &  & $y$ & $2{\times}10^{-6}$ & 1.00/1.00 \\
+Spherical pendulum & curved & 0 & -- & -- & -- \\
+\bottomrule
+\end{tabular}

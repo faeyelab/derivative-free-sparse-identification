@@ -1,0 +1,19 @@
+\begin{tabular}{@{}llp{3.1cm}cc@{}}
+\toprule
+\textbf{Record} & \textbf{Fit} & \textbf{Selected terms (coefficient)} & $\hat\phi$ & gap \\
+\midrule
+Pendulum & fixed step & $\sin x$ (-1.36) & 1.22e+03 & 18.56 \\
+ & trapezoid & $1$ (0.0112), $\sin x$ (-1.36), $x^2x'$ (-0.0483) & 53.6 & 0.26 \\
+ & gaps removed & $1$ (0.012), $\sin x$ (-1.36), $\dot x$ (-0.0126) & 9.45 & 0.48 \\
+ & first half & $\sin x$ (-1.36) & 731 & 2.31 \\
+ & second half & $x^2$ (0.0303), $\sin x$ (-1.35) & 2.91 & 7.81 \\
+ & hold-out NRMSE & \CWS{} 0.081, SINDy 0.558 & & \\
+\midrule
+Air track & fixed step & $x$ (-6.22), $\dot x$ (-0.0362), $x^2x'$ (1.02e-05) & 3.46 & 3.20 \\
+ & trapezoid & $x$ (-6.22), $\dot x$ (-0.0364), $x^2x'$ (1.02e-05) & 3.45 & 3.47 \\
+ & gaps removed & $x$ (-6.22), $\dot x$ (-0.0362), $x^2x'$ (1.02e-05) & 3.46 & 3.20 \\
+ & first half & $x$ (-6.22) & 1.58 & 12.74 \\
+ & second half & $x$ (-6.22) & 1.91 & 16.74 \\
+ & hold-out NRMSE & \CWS{} 0.029, SINDy 0.032 & & \\
+\bottomrule
+\end{tabular}

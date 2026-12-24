@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lccccc|c@{}}
+\toprule
+\textbf{Variant} & \multicolumn{4}{>{\columncolor{wfsAHead}}c}{\textbf{Mean F1 at} $\sigma=$} & \cellcolor{wfsAHead}All & \cellcolor{wfsBHead}\CWS{} minus variant \\
+ & 0 & $10^{-3}$ & $10^{-2}$ & $5{\times}10^{-2}$ & & \cellcolor{wfsBHead}(95\% interval) \\
+\midrule
+\rowcolor{wfsOurs}\CWS{} (exact search, $\hat\nu$, $2\rho_{\mathrm{req}}$, $\kappa_0$) & 0.957 & 0.953 & 0.952 & 0.895 & 0.939 & -- \\
+noise scale: row-average variance & 0.957 & 0.953 & 0.951 & 0.899 & 0.940 & $-.00$ {\tiny[-.00, +.00]} \\
+noise scale: sampler's ridge variance & 0.961 & 0.953 & 0.950 & 0.891 & 0.939 & $+.00$ {\tiny[-.00, +.00]} \\
+penalty: BIC, $\tfrac12\log M$ & 0.957 & 0.951 & 0.950 & 0.890 & 0.937 & $+.00$ {\tiny[-.00, +.01]} \\
+penalty: EBIC, $\tfrac12(\log M{+}2\log P)$ & 0.956 & 0.953 & 0.952 & 0.894 & 0.939 & $+.00$ {\tiny[-.00, +.00]} \\
+search: greedy forward & 0.762 & 0.759 & 0.769 & 0.739 & 0.757 & $+.18$ {\tiny[+.09, +.28]} \\
+no conditioning constraint ($\kappa_0{=}0$) & 0.980 & 0.976 & 0.972 & 0.902 & 0.957 & $-.02$ {\tiny[-.06, +.00]} \\
+true noise level in $\hat C$ & 0.957 & 0.953 & 0.952 & 0.895 & 0.939 & $+.00$ {\tiny[+.00, +.00]} \\
+pilot (sampler, no exact search) & 0.966 & 0.950 & 0.927 & 0.832 & 0.919 & $+.02$ {\tiny[+.01, +.04]} \\
+\bottomrule
+\end{tabular}

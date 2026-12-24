@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/
+*.log
+mssp/data_ext/
+wfsel_core/data/

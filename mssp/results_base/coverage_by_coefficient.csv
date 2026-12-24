@@ -1,0 +1,197 @@
+system,equation,term,sigma,oracle_covered,oracle_n,selected_covered,selected_n
+brusselator,0,1,0.01,46,50,36,41
+brusselator,0,x,0.01,46,50,38,50
+brusselator,0,x^2 y,0.01,46,50,46,50
+brusselator,1,x,0.01,45,50,42,50
+brusselator,1,x^2 y,0.01,47,50,44,50
+cubic_damped_osc,0,x^3,0.01,45,50,44,50
+cubic_damped_osc,0,y^3,0.01,44,50,43,50
+cubic_damped_osc,1,x^3,0.01,43,50,41,50
+cubic_damped_osc,1,y^3,0.01,42,50,41,50
+driven_duffing,0,cos(wt),0.01,42,50,42,50
+driven_duffing,0,x,0.01,45,50,45,50
+driven_duffing,0,x',0.01,44,50,44,50
+driven_duffing,0,x^3,0.01,43,50,43,50
+fitzhugh_nagumo,0,1,0.01,48,50,43,50
+fitzhugh_nagumo,0,x,0.01,46,50,38,50
+fitzhugh_nagumo,0,x^3,0.01,45,50,39,50
+fitzhugh_nagumo,0,y,0.01,44,50,41,50
+fitzhugh_nagumo,1,1,0.01,47,50,47,50
+fitzhugh_nagumo,1,x,0.01,46,50,46,50
+fitzhugh_nagumo,1,y,0.01,48,50,48,50
+hindmarsh_rose,0,1,0.01,43,50,16,50
+hindmarsh_rose,0,x^2,0.01,44,50,15,40
+hindmarsh_rose,0,x^3,0.01,44,50,14,46
+hindmarsh_rose,0,y,0.01,44,50,10,41
+hindmarsh_rose,0,z,0.01,45,50,3,22
+hindmarsh_rose,1,1,0.01,48,50,14,48
+hindmarsh_rose,1,x^2,0.01,48,50,15,44
+hindmarsh_rose,1,y,0.01,48,50,15,37
+hindmarsh_rose,2,1,0.01,45,50,45,50
+hindmarsh_rose,2,x,0.01,45,50,45,50
+hindmarsh_rose,2,z,0.01,45,50,45,50
+hopf,0,x,0.01,42,50,40,50
+hopf,0,x y^2,0.01,47,50,46,50
+hopf,0,x^3,0.01,45,50,44,50
+hopf,0,y,0.01,43,50,43,50
+hopf,1,x,0.01,40,50,38,50
+hopf,1,x^2 y,0.01,42,50,39,50
+hopf,1,y,0.01,43,50,41,50
+hopf,1,y^3,0.01,46,50,43,50
+inertia_pendulum,0,D2[x^3/3],0.01,44,50,42,50
+inertia_pendulum,0,sin(x),0.01,44,50,42,49
+linear_damped_osc,0,x,0.01,44,50,43,50
+linear_damped_osc,0,y,0.01,45,50,45,50
+linear_damped_osc,1,x,0.01,45,50,45,50
+linear_damped_osc,1,y,0.01,47,50,46,50
+lorenz,0,x,0.01,49,50,41,50
+lorenz,0,y,0.01,46,50,35,50
+lorenz,1,x,0.01,44,50,28,50
+lorenz,1,x z,0.01,45,50,29,49
+lorenz,1,y,0.01,42,50,28,39
+lorenz,2,x y,0.01,47,50,39,50
+lorenz,2,z,0.01,45,50,42,50
+lotka_volterra,0,x,0.01,42,50,43,50
+lotka_volterra,0,x y,0.01,44,50,43,50
+lotka_volterra,1,x y,0.01,44,50,43,50
+lotka_volterra,1,y,0.01,47,50,45,50
+morris_lecar,0,1,0.01,45,50,43,50
+morris_lecar,0,x,0.01,47,50,42,49
+morris_lecar,0,x^3,0.01,45,50,40,50
+morris_lecar,0,y,0.01,47,50,44,50
+morris_lecar,1,x,0.01,43,50,43,50
+morris_lecar,1,y,0.01,47,50,47,50
+oregonator,0,x,0.01,10,50,0,0
+oregonator,0,x y,0.01,0,50,0,0
+oregonator,0,x^2,0.01,44,50,0,0
+oregonator,0,y,0.01,0,50,0,0
+oregonator,1,x y,0.01,0,50,0,0
+oregonator,1,y,0.01,0,50,0,50
+oregonator,1,z,0.01,50,50,47,50
+oregonator,2,x,0.01,49,50,0,0
+oregonator,2,z,0.01,49,50,43,50
+pendulum_drag,0,sin(x),0.01,43,50,43,50
+pendulum_drag,0,x',0.01,40,50,40,50
+roessler,0,y,0.01,42,50,42,50
+roessler,0,z,0.01,43,50,43,50
+roessler,1,x,0.01,44,50,44,50
+roessler,1,y,0.01,47,50,46,50
+roessler,2,1,0.01,42,50,42,50
+roessler,2,x z,0.01,48,50,37,50
+roessler,2,z,0.01,46,50,39,50
+selkov,0,x,0.01,48,50,38,49
+selkov,0,x^2 y,0.01,46,50,42,50
+selkov,0,y,0.01,42,50,38,50
+selkov,1,1,0.01,47,50,42,50
+selkov,1,x^2 y,0.01,44,50,39,50
+selkov,1,y,0.01,45,50,41,50
+simple_pendulum,0,sin(x),0.01,42,50,42,50
+spring_mass_damper,0,x,0.01,47,50,47,50
+spring_mass_damper,0,x',0.01,40,50,40,50
+van_der_pol,0,y,0.01,45,50,45,50
+van_der_pol,1,x,0.01,45,50,41,50
+van_der_pol,1,x^2 y,0.01,44,50,44,50
+van_der_pol,1,y,0.01,45,50,45,50
+var_inertia_cubic,0,D2[x^3/3],0.01,47,50,43,50
+var_inertia_cubic,0,x,0.01,47,50,43,49
+var_mass_linear,0,D2[x^2/2],0.01,44,50,44,50
+var_mass_linear,0,x,0.01,44,50,44,50
+var_mass_linear,0,x',0.01,45,50,45,50
+brusselator,0,1,0.05,46,50,30,38
+brusselator,0,x,0.05,46,50,30,48
+brusselator,0,x^2 y,0.05,46,50,46,50
+brusselator,1,x,0.05,46,50,41,49
+brusselator,1,x^2 y,0.05,47,50,44,50
+cubic_damped_osc,0,x^3,0.05,45,50,44,50
+cubic_damped_osc,0,y^3,0.05,44,50,44,50
+cubic_damped_osc,1,x^3,0.05,43,50,40,50
+cubic_damped_osc,1,y^3,0.05,42,50,41,50
+driven_duffing,0,cos(wt),0.05,43,50,43,50
+driven_duffing,0,x,0.05,45,50,45,50
+driven_duffing,0,x',0.05,44,50,44,50
+driven_duffing,0,x^3,0.05,43,50,43,50
+fitzhugh_nagumo,0,1,0.05,48,50,28,50
+fitzhugh_nagumo,0,x,0.05,46,50,20,26
+fitzhugh_nagumo,0,x^3,0.05,45,50,21,50
+fitzhugh_nagumo,0,y,0.05,45,50,25,50
+fitzhugh_nagumo,1,1,0.05,47,50,46,50
+fitzhugh_nagumo,1,x,0.05,46,50,45,50
+fitzhugh_nagumo,1,y,0.05,48,50,47,50
+hindmarsh_rose,0,1,0.05,39,50,21,46
+hindmarsh_rose,0,x^2,0.05,35,50,24,47
+hindmarsh_rose,0,x^3,0.05,38,50,17,40
+hindmarsh_rose,0,y,0.05,35,50,16,38
+hindmarsh_rose,0,z,0.05,39,50,5,16
+hindmarsh_rose,1,1,0.05,48,50,12,36
+hindmarsh_rose,1,x^2,0.05,46,50,12,32
+hindmarsh_rose,1,y,0.05,46,50,11,33
+hindmarsh_rose,2,1,0.05,45,50,39,50
+hindmarsh_rose,2,x,0.05,45,50,44,49
+hindmarsh_rose,2,z,0.05,45,50,38,44
+hopf,0,x,0.05,42,50,40,50
+hopf,0,x y^2,0.05,47,50,45,49
+hopf,0,x^3,0.05,44,50,43,50
+hopf,0,y,0.05,43,50,42,50
+hopf,1,x,0.05,40,50,38,50
+hopf,1,x^2 y,0.05,42,50,37,49
+hopf,1,y,0.05,43,50,42,50
+hopf,1,y^3,0.05,46,50,43,50
+inertia_pendulum,0,D2[x^3/3],0.05,43,50,4,7
+inertia_pendulum,0,sin(x),0.05,44,50,4,50
+linear_damped_osc,0,x,0.05,44,50,42,50
+linear_damped_osc,0,y,0.05,45,50,44,50
+linear_damped_osc,1,x,0.05,45,50,45,50
+linear_damped_osc,1,y,0.05,47,50,45,50
+lorenz,0,x,0.05,49,50,38,50
+lorenz,0,y,0.05,46,50,37,50
+lorenz,1,x,0.05,44,50,13,50
+lorenz,1,x z,0.05,45,50,10,28
+lorenz,1,y,0.05,42,50,10,35
+lorenz,2,x y,0.05,47,50,38,50
+lorenz,2,z,0.05,45,50,42,50
+lotka_volterra,0,x,0.05,42,50,43,50
+lotka_volterra,0,x y,0.05,44,50,43,50
+lotka_volterra,1,x y,0.05,45,50,43,50
+lotka_volterra,1,y,0.05,46,50,43,50
+morris_lecar,0,1,0.05,45,50,42,49
+morris_lecar,0,x,0.05,47,50,13,13
+morris_lecar,0,x^3,0.05,45,50,12,50
+morris_lecar,0,y,0.05,46,50,42,50
+morris_lecar,1,x,0.05,43,50,43,50
+morris_lecar,1,y,0.05,47,50,46,50
+oregonator,0,x,0.05,7,50,0,0
+oregonator,0,x y,0.05,0,50,0,0
+oregonator,0,x^2,0.05,50,50,0,0
+oregonator,0,y,0.05,0,50,0,0
+oregonator,1,x y,0.05,0,50,0,0
+oregonator,1,y,0.05,2,50,0,50
+oregonator,1,z,0.05,50,50,46,50
+oregonator,2,x,0.05,50,50,0,0
+oregonator,2,z,0.05,50,50,43,50
+pendulum_drag,0,sin(x),0.05,44,50,44,50
+pendulum_drag,0,x',0.05,41,50,41,50
+roessler,0,y,0.05,42,50,42,50
+roessler,0,z,0.05,43,50,43,50
+roessler,1,x,0.05,44,50,44,50
+roessler,1,y,0.05,47,50,46,50
+roessler,2,1,0.05,43,50,21,50
+roessler,2,x z,0.05,48,50,21,24
+roessler,2,z,0.05,46,50,21,50
+selkov,0,x,0.05,48,50,35,42
+selkov,0,x^2 y,0.05,46,50,44,50
+selkov,0,y,0.05,42,50,39,49
+selkov,1,1,0.05,46,50,39,47
+selkov,1,x^2 y,0.05,44,50,39,50
+selkov,1,y,0.05,44,50,38,50
+simple_pendulum,0,sin(x),0.05,42,50,42,50
+spring_mass_damper,0,x,0.05,47,50,47,50
+spring_mass_damper,0,x',0.05,40,50,40,50
+van_der_pol,0,y,0.05,45,50,45,50
+van_der_pol,1,x,0.05,44,50,38,49
+van_der_pol,1,x^2 y,0.05,44,50,45,50
+van_der_pol,1,y,0.05,43,50,43,50
+var_inertia_cubic,0,D2[x^3/3],0.05,47,50,42,50
+var_inertia_cubic,0,x,0.05,48,50,0,0
+var_mass_linear,0,D2[x^2/2],0.05,46,50,46,50
+var_mass_linear,0,x,0.05,44,50,44,50
+var_mass_linear,0,x',0.05,45,50,45,50

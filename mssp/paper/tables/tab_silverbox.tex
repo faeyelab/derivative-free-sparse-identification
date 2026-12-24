@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lc|ccc@{}}
+\toprule
+\textbf{Model} & Terms & \multicolumn{3}{>{\columncolor{wfsAHead}}c@{}}{\textbf{Simulation RMSE (mV)}} \\
+ & & Multisine & Arrow, interp. & Arrow, full \\
+\midrule
+\rowcolor{wfsOurs}\textbf{\CWS{} (ours)} & 6 & \textbf{2.45} & \textbf{1.94} & \textbf{2.62} \\
+\rowcolor{wfsOurs}\CWS, $\hat\nu$ from residual & 8 & 2.47 & 1.95 & 2.87 \\
+Pilot & 9 & 2.51 & 1.98 & 2.89 \\
+MSTLS, WSINDy loss & 6 & 5.87 & 4.49 & 6.12 \\
+MSTLS, tuned threshold & 8 & 2.47 & 1.95 & 2.87 \\
+SINDy, EBIC threshold & 8 & 5.01 & 3.90 & 5.78 \\
+SINDy, tuned threshold & 5 & 4.99 & 3.88 & 6.31 \\
+Linear, second order & 4 & 7.22 & 6.73 & 14.52 \\
+\bottomrule
+\end{tabular}

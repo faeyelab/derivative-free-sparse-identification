@@ -1,0 +1,30 @@
+\begin{tabular}{@{}lccccc|cc@{}}
+\toprule
+\multirow{2}{*}{\textbf{Method}} & \multicolumn{5}{>{\columncolor{wfsAHead}}c|}{\textbf{Support F1 by group}} & \multicolumn{2}{>{\columncolor{wfsBHead}}c}{\textbf{All 20 systems}} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+ & 2nd-ord. (3) & Canon. (4) & 1st-ord. (8) & Stiff/f. (2) & Cons.-law (3) & F1 & Err. \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{External baselines, state library}} \\
+SINDy & 0.36 & 0.65 & 0.56 & 0.46 & 0.32 & 0.50 & 0.27 \\
+WSINDy & 0.34 & 0.68 & 0.80 & 0.56 & 0.40 & 0.62 & 0.036 \\
+SINDy-PI & 0.44 & 0.89 & 0.76 & 0.57 & 0.38 & 0.66 & 0.036 \\
+SR3 & 0.52 & 0.35 & 0.37 & 0.42 & 0.40 & 0.40 & 0.26 \\
+E-SINDy & 0.38 & 0.65 & 0.57 & 0.47 & 0.32 & 0.51 & 0.27 \\
+ARGOS & 0.24 & 0.80 & 0.64 & 0.57 & 0.22 & 0.54 & 0.16 \\
+NODE+d & 0.23 & 0.23 & 0.32 & 0.49 & 0.30 & 0.30 & 0.69 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Our library and pruning}} \\
+WSINDy-poly & 0.22 & 0.68 & 0.91 & 0.51 & 0.33 & 0.64 & $4{\times}10^{-3}$ \\
+SINDy-par & 0.72 & 0.67 & 0.56 & 0.59 & 0.69 & 0.63 & 0.069 \\
+WSINDy-par & 0.88 & 0.77 & 0.77 & 0.67 & 0.79 & 0.78 & $2{\times}10^{-3}$ \\
+WSINDy-full & 0.69 & 0.68 & 0.80 & 0.67 & 0.65 & 0.72 & $1{\times}10^{-3}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Other selectors on the identical design}} \\
+STLSQ--EBIC & 0.98 & 0.94 & 0.80 & 0.69 & 0.87 & 0.86 & $5{\times}10^{-4}$ \\
+MSTLS & 0.91 & 0.77 & 0.87 & 0.36 & 0.72 & 0.78 & $5{\times}10^{-4}$ \\
+MSTLS--WENDy & 0.84 & 0.77 & 0.86 & 0.36 & 0.78 & 0.77 & $6{\times}10^{-4}$ \\
+\midrule
+Pilot (sampler) & \textbf{1.00} & 0.95 & 0.92 & \textbf{0.76} & 0.91 & 0.92 & \textbf{\boldmath$3{\times}10^{-4}$} \\
+\rowcolor{wfsOurs}\textbf{\CWS{} (ours)} & \textbf{1.00} & \textbf{1.00} & \textbf{0.94} & 0.76 & \textbf{0.92} & \textbf{0.94} & $3{\times}10^{-4}$ \\
+\bottomrule
+\end{tabular}

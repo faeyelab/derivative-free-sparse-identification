@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Method & Terms & $M$ & $F_c$ & $F_v^{+}$ & $F_v^{-}$ & Offset & Closed loop & Inverse \\
+ & & (kg) & (N) & (N\,s/m) & (N\,s/m) & (N) & $e_F$ (\%) & $e_F$ (\%) \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Benchmark estimators (IDIM-IV and DIDIM also simulate the closed loop with the controller)}} \\
+IDIM-LS, benchmark model \cite{janot2019emps} & 4 & 95.11 & 20.39 & 203.5 & 203.5 & $-3.16$ & 8.69 & 5.98 \\
+IDIM-LS, asymmetric model \cite{janot2019emps} & 5 & 95.15 & 20.39 & 166.7 & 240.4 & $-0.24$ & 8.27 & 5.36 \\
+IDIM-IV, asymmetric model \cite{janot2014generic} & 5 & 95.01 & 20.53 & 166.5 & 238.2 & $-0.36$ & 8.25 & 5.33 \\
+DIDIM, benchmark model \cite{gautier2013didim} & 4 & 93.70 & 20.10 & 207.9 & 207.9 & $-3.18$ & 8.55 & 5.89 \\
+DIDIM, asymmetric model \cite{gautier2013didim} & 5 & 93.74 & 20.09 & 171.2 & 244.5 & $-0.27$ & \textbf{8.11} & \textbf{5.26} \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Sparse regression and weak-form least squares}} \\
+SINDy (strong form) & 9 & 97.23 & 20.40 & 168.5 & 238.3 & $-0.42$ & 8.78 & 5.79 \\
+Weak LS, benchmark structure & 4 & 94.73 & 20.69 & 200.5 & 200.5 & $-3.18$ & 8.67 & 5.94 \\
+MSTLS (WSINDy loss) & 4 & 94.72 & 20.61 & 162.1 & 240.6 & $0.00$ & 8.22 & 5.31 \\
+\rowcolor{wfsOurs}\CWS{} (ours) & 7 & 94.84 & 20.83 & 160.8 & 237.2 & $0.00$ & 8.23 & 5.30 \\
+\bottomrule
+\end{tabular}

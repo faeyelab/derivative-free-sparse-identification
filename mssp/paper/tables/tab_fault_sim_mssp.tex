@@ -1,0 +1,18 @@
+\begin{tabular}{@{}ll|cc|cc|cc|cc@{}}
+\toprule
+\textbf{Fault} & \textbf{Size} & \multicolumn{2}{>{\columncolor{wfsOurs}}c|}{\textbf{weak, \CWS}} & \multicolumn{2}{>{\columncolor{wfsAHead}}c|}{deriv., \CWS} & \multicolumn{2}{>{\columncolor{wfsAHead}}c|}{deriv., same window} & \multicolumn{2}{>{\columncolor{wfsAHead}}c@{}}{deriv., SINDy} \\
+ & & det. & delay & det. & delay & det. & delay & det. & delay \\
+\midrule
+actuator gain loss & 2\% & 98\% & 2.6 & 16\% & 2.8 & 34\% & 5.3 & 2\% & 1.5 \\
+actuator gain loss & 5\% & 94\% & 1.2 & 60\% & 3.4 & 64\% & 2.6 & 0\% & -- \\
+actuator gain loss & 10\% & 94\% & 0.7 & 66\% & 2.1 & 70\% & 1.9 & 0\% & -- \\
+actuator gain loss & 20\% & 96\% & 0.7 & 72\% & 0.9 & 70\% & 1.2 & 28\% & 10.3 \\
+trolley friction increase & +50\% & 94\% & 1.2 & 42\% & 5.5 & 56\% & 5.4 & 2\% & 7.1 \\
+trolley friction increase & +100\% & 96\% & 0.7 & 72\% & 1.8 & 72\% & 1.9 & 10\% & 6.4 \\
+trolley friction increase & +200\% & 92\% & 0.7 & 74\% & 1.0 & 72\% & 1.0 & 26\% & 5.8 \\
+suspension-joint damping & $d=0.01$ & 6\% & 9.8 & 2\% & 16.5 & 0\% & -- & 0\% & -- \\
+suspension-joint damping & $d=0.03$ & 0\% & -- & 2\% & 11.1 & 0\% & -- & 2\% & 14.1 \\
+\midrule
+healthy records & -- & \multicolumn{2}{c|}{16\% alarm} & \multicolumn{2}{c|}{34\% alarm} & \multicolumn{2}{c|}{36\% alarm} & \multicolumn{2}{c@{}}{10\% alarm} \\
+\bottomrule
+\end{tabular}
